@@ -2,13 +2,21 @@
   "name": "krzysztof-moskalik/api-client-bundle",
   "type": "symfony-bundle",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Bridge for KrzysztofMoskalik\\ApiClient",
   "autoload": {
     "psr-4": {
       "KrzysztofMoskalik\\ApiClientBundle\\": ""
     }
   },
+  "authors": [
+    {
+      "name": "Krzysztof Moskalik",
+      "email": "kontakt@krzysztof-moskalik.pl",
+      "homepage": "https://krzysztof-moskalik.pl",
+      "role": "Developer"
+    }
+  ],
   "require": {
     "php": ">=8.5",
     "symfony/property-access": "^8.0",
@@ -17,7 +25,11 @@
     "symfony/yaml": "^8.0",
     "symfony/framework-bundle": "^8.0",
     "symfony/serializer": "^8.0",
-    "krzysztof-moskalik/api-client": "^1.0.0"
+    "krzysztof-moskalik/api-client": "^1.0.0",
+    "psr/http-client": "^1.0"
+  },
+  "suggest": {
+    "guzzlehttp/guzzle": "^7.10"
   },
   "extra": {
     "branch-alias": {

@@ -2,6 +2,7 @@
 
 namespace KrzysztofMoskalik\ApiClientBundle\DependencyInjection;
 
+use Psr\Http\Client\ClientInterface;
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
 use Symfony\Component\Config\Definition\ConfigurationInterface;
 
@@ -14,6 +15,11 @@ final class Configuration implements ConfigurationInterface
 
         $treeBuilder->getRootNode()
             ->children()
+                ->arrayNode('global')
+                    ->children()
+                        ->scalarNode('client')->end()
+                    ->end()
+                ->end()
                 ->arrayNode('api')
                     ->useAttributeAsKey('name')
                     ->arrayPrototype()
